@@ -53,7 +53,7 @@ Hoje, me dedico ao desenvolvimento em **Java**, criando **mods para Minecraft** 
 
 ### ⚙️ Estatísticas do GitHub
 
-<table>
+<table align="center">
   <tr>
     <td align="center">
       <img height="140" src="https://github-readme-stats-fast.vercel.app/api?username=carlos0ff&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub">
@@ -65,11 +65,12 @@ Hoje, me dedico ao desenvolvimento em **Java**, criando **mods para Minecraft** 
       <img height="140" src="https://streak-stats.demolab.com/?user=carlos0ff&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições">
     </td>
   </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Resumo do perfil no GitHub">
+    </td>
+  </tr>
 </table>
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Resumo do perfil no GitHub">
-</p>
 
 ---
 
