@@ -1,42 +1,34 @@
-<h1 align="center">Olá, eu sou José Carlos 👋</h1>
+<img align="right" width="400" src="./computer-illustration.svg" alt="Ilustração animada de um notebook com código e um copo de café">
 
-<p align="center"><strong>Desenvolvedor Backend · PHP | Laravel | APIs REST</strong></p>
+<h2 align="center">Olá, eu sou José Carlos <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Medium%20Skin%20Tone.png" alt="Emoji de pessoa desenvolvedora" width="40" height="40"></h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/carlos0ff/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:carlosiilva66@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <a href="https://carlos0ff.dev" target="_blank"><img src="https://img.shields.io/badge/Portfólio-1856ED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
-  <a href="https://github.com/carlos0ff" target="_blank"><img src="https://img.shields.io/badge/carlos0ff-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  Desenvolvedor Backend | PHP e Laravel | APIs REST e aplicações web
 </p>
 
----
+### 😄 Sobre mim
 
-<img align="right" width="380" src="./computer-illustration.svg" alt="Ilustração animada de um notebook com código e um copo de café">
+Sou desenvolvedor backend com foco em **PHP** e **Laravel**, construindo APIs e aplicações web com código claro e de fácil manutenção. No frontend, trabalho com **Vue.js**, **Inertia.js** e **Tailwind CSS**.
 
-### 👨‍💻 Sobre mim
+Meu contato com tecnologia começou aos **14 anos**, com cursos de montagem e manutenção de computadores. No ensino médio, desenvolvi projetos de eletrônica, redes e automação com Arduino em C e, aos **16 anos**, já programava em **C#** e **PHP**.
 
-Desenvolvedor backend com foco em **PHP** e **Laravel**, construindo **APIs e aplicações web** com código claro e de fácil manutenção. No frontend, trabalho com **Vue.js**, **Inertia.js** e **Tailwind CSS**.
-
-Atuo com tecnologia desde os **14 anos**, quando comecei com montagem e manutenção de computadores e fui convidado para ser **jovem aprendiz**. Aos **16**, já programava em **C#** e **PHP**, além de projetos de eletrônica, redes e automação com Arduino.
-
-A experiência em **suporte técnico** e programação de **centrais automotivas** me deu uma base sólida para investigar falhas, documentar soluções e resolver problemas de forma estruturada.
-
-- 🔭 **Foco atual:** APIs REST com Laravel e aplicações com Vue.js + Inertia.js
-- 🌱 **Estudando:** arquitetura de software, testes automatizados e Java com Spring Boot
+A experiência em suporte técnico e programação de centrais automotivas me ensinou a investigar falhas, documentar soluções e resolver problemas de forma estruturada. Hoje estudo arquitetura de software, testes automatizados e Java com Spring Boot.
 
 ### <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25" alt="Ícone animado"> Minhas Stacks de Desenvolvimento
 
-**⚙️ Backend** — foco principal em PHP e Laravel  
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,java,spring" alt="PHP, Laravel, Node.js, Java e Spring Boot">
-
-**🎨 Frontend** — Vue.js com Inertia.js  
-<img src="https://skillicons.dev/icons?i=vue,ts,react,tailwind,vite" alt="Vue.js, TypeScript, React, Tailwind CSS e Vite">
-
-**🗄️ Banco de dados**  
-<img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL e PostgreSQL">
-
-**🐳 DevOps e ferramentas**  
-<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions" alt="Docker, Git, GitHub e GitHub Actions">
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Inertia.js](https://img.shields.io/badge/-Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 <br clear="right">
 
@@ -55,6 +47,12 @@ A experiência em **suporte técnico** e programação de **centrais automotivas
 </p>
 
 ---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/carlos0ff/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:carlosiilva66@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://carlos0ff.dev" target="_blank"><img src="https://img.shields.io/badge/Portfólio-1856ED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=carlos0ff&label=Visualiza%C3%A7%C3%B5es+do+perfil&color=1856ED&style=flat-square" alt="Visualizações do perfil">
