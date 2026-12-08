@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&center=true&vCenter=true&duration=3000&pause=800&color=1856ED&size=32&width=800&lines=Ol%C3%A1%2C+eu+sou+Jos%C3%A9+Carlos;Desenvolvedor+Backend;PHP+%7C+Laravel+%7C+APIs+REST" alt="Olá, eu sou José Carlos — Desenvolvedor Backend">
-</p>
+<h1 align="center">Olá, eu sou José Carlos 👋</h1>
+
+<p align="center"><strong>Desenvolvedor Backend · PHP | Laravel | APIs REST</strong></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/carlos0ff/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -11,7 +11,7 @@
 
 ---
 
-<img align="right" width="380" src="./computer-illustration.png" alt="Ilustração de um notebook com código e um copo de café">
+<img align="right" width="380" src="./computer-illustration.svg" alt="Ilustração animada de um notebook com código e um copo de café">
 
 ### 👨‍💻 Sobre mim
 
