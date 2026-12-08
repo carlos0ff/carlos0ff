@@ -67,6 +67,10 @@ Hoje, me dedico ao desenvolvimento em **Java**, criando **mods para Minecraft** 
   </tr>
 </table>
 
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Resumo do perfil no GitHub">
+</p>
+
 ---
 
 <h3 align="center">📍 Visitantes do perfil</h3>
