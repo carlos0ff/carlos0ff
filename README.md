@@ -24,9 +24,19 @@ A experiência em **suporte técnico** e programação de **centrais automotivas
 - 🔭 **Foco atual:** APIs REST com Laravel e aplicações com Vue.js + Inertia.js
 - 🌱 **Estudando:** arquitetura de software, testes automatizados e Java com Spring Boot
 
-### <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25" alt="Ícone animado"> Tecnologias
+### <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25" alt="Ícone animado"> Minhas Stacks de Desenvolvimento
 
-<img src="https://skillicons.dev/icons?i=php,laravel,vue,tailwind,ts,react,nodejs,java,spring,mysql,postgres,docker&perline=6" alt="PHP, Laravel, Vue.js, Tailwind CSS, TypeScript, React, Node.js, Java, Spring Boot, MySQL, PostgreSQL e Docker">
+**⚙️ Backend** — foco principal em PHP e Laravel  
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,java,spring" alt="PHP, Laravel, Node.js, Java e Spring Boot">
+
+**🎨 Frontend** — Vue.js com Inertia.js  
+<img src="https://skillicons.dev/icons?i=vue,ts,react,tailwind,vite" alt="Vue.js, TypeScript, React, Tailwind CSS e Vite">
+
+**🗄️ Banco de dados**  
+<img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL e PostgreSQL">
+
+**🐳 DevOps e ferramentas**  
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions" alt="Docker, Git, GitHub e GitHub Actions">
 
 <br clear="right">
 
