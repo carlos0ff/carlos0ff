@@ -30,18 +30,12 @@ A experiência em suporte técnico e programação de centrais automotivas me en
 
 ### 📊 Estatísticas do GitHub
 
-<p align="center">
-  <img width="34.4%" src="https://github-readme-stats-fast.vercel.app/api?username=carlos0ff&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub">
-  <img width="26.1%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=carlos0ff&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas">
-  <img width="36.5%" src="https://streak-stats.demolab.com/?user=carlos0ff&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições">
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Resumo de contribuições no GitHub">
-</p>
+<p align="center"><img width="35.4%" src="https://github-readme-stats-fast.vercel.app/api?username=carlos0ff&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"><img width="26.9%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=carlos0ff&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"><img width="37.6%" src="https://streak-stats.demolab.com/?user=carlos0ff&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"><br><img width="99.9%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Resumo de contribuições no GitHub"></p>
 
 ---
 
+<h3 align="center">👀 Quem passou por aqui</h3>
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=carlos0ff&label=Visualiza%C3%A7%C3%B5es+do+perfil&color=1856ED&style=flat-square" alt="Visualizações do perfil">
+  <img src="https://komarev.com/ghpvc/?username=carlos0ff&label=VISUALIZA%C3%87%C3%95ES+DO+PERFIL&color=1856ED&style=for-the-badge&abbreviated=true" alt="Visualizações do perfil">
 </p>
