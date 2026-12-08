@@ -37,5 +37,5 @@ A experiência em suporte técnico e programação de centrais automotivas me en
 <h3 align="center">👀 Quem passou por aqui</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=carlos0ff&label=VISUALIZA%C3%87%C3%95ES+DO+PERFIL&color=1856ED&style=for-the-badge&abbreviated=true" alt="Visualizações do perfil">
+  <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dcarlos0ff%26abbreviated%3Dtrue&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&labelColor=1a1b27&color=70a5fd&logo=github&logoColor=70a5fd&style=for-the-badge" alt="Visualizações do perfil">
 </p>
