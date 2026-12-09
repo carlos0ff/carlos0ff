@@ -30,6 +30,18 @@ A experiência em suporte técnico e programação de centrais automotivas me en
 
 ---
 
+### 📌 Em destaque
+
+<p align="center">
+  <a href="https://github.com/carlos0ff/mvc-explicado"><img src="./banner-mvc.png" alt="M • V • C: Model, View e Controller. Cada camada com uma única responsabilidade" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/carlos0ff/mvc-explicado"><b>MVC explicado com um restaurante</b></a>: Model, View e Controller na prática, com exemplo em Laravel.
+</p>
+
+---
+
 ### 📊 Estatísticas do GitHub
 
 <p align="center"><img width="35.4%" src="https://github-readme-stats-fast.vercel.app/api?username=carlos0ff&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"><img width="26.9%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=carlos0ff&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"><img width="37.6%" src="https://streak-stats.demolab.com/?user=carlos0ff&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"><br><img width="99.9%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Resumo de contribuições no GitHub"></p>
