@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/carlos0ff/mvc-explicado"><img src="./banner-mvc.png" alt="M • V • C: Model, View e Controller. Cada camada com uma única responsabilidade" width="100%"></a>
+</p>
+
 <img align="right" width="400" src="./computer-illustration.svg" alt="Ilustração animada de um notebook com código e um copo de café">
 
 <h2 align="center">Olá, eu sou José Carlos <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Medium%20Skin%20Tone.png" alt="Emoji de pessoa desenvolvedora" width="40" height="40"></h2>
@@ -27,18 +31,6 @@ A experiência em suporte técnico e programação de centrais automotivas me en
 </p>
 
 <br clear="right">
-
----
-
-### 📌 Em destaque
-
-<p align="center">
-  <a href="https://github.com/carlos0ff/mvc-explicado"><img src="./banner-mvc.png" alt="M • V • C: Model, View e Controller. Cada camada com uma única responsabilidade" width="100%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/carlos0ff/mvc-explicado"><b>MVC explicado com um restaurante</b></a>: Model, View e Controller na prática, com exemplo em Laravel.
-</p>
 
 ---
 
