@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/carlos0ff/mvc-explicado"><img src="./banner-mvc.png" alt="M • V • C: Model, View e Controller. Cada camada com uma única responsabilidade" width="100%"></a>
+  <img src="./banner-perfil.png" alt="José Carlos (@carlos0ff), desenvolvedor backend: PHP e Laravel, APIs REST. Stack: PHP, Laravel, Vue.js, MySQL e Docker" width="100%">
 </p>
 
 <img align="right" width="400" src="./computer-illustration.svg" alt="Ilustração animada de um notebook com código e um copo de café">
