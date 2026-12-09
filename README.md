@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./banner-perfil.png" alt="José Carlos (@carlos0ff), desenvolvedor backend: PHP e Laravel, APIs REST. Stack: PHP, Laravel, Vue.js, MySQL e Docker" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-perfil-dark.png">
+    <img src="./banner-perfil.png" alt="José Carlos (@carlos0ff), desenvolvedor backend: PHP e Laravel, APIs REST. Stack: PHP, Laravel, Vue.js, MySQL e Docker" width="100%">
+  </picture>
 </p>
 
 <img align="right" width="400" src="./computer-illustration.svg" alt="Ilustração animada de um notebook com código e um copo de café">
