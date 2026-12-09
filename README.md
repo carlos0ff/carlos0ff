@@ -32,8 +32,50 @@ No ensino médio, desenvolvi projetos de eletrônica, redes e automação com **
 
 ## 🚀 Projetos em destaque
 
-| Projeto | Sobre |
-|---|---|
+Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
+
+[<img align="left" height="94" width="94" alt="Ícone do Boilerplate Laravel" src="./projetos/boilerplate-laravel.png"/>](https://github.com/carlos0ff/boilerplate-laravel)
+
+**Boilerplate full-stack** \
+[**boilerplate-laravel**](https://github.com/carlos0ff/boilerplate-laravel) • Full-stack \
+Linguagens & Tecnologias: `PHP 8.5`, `Laravel 13`, `Vue 3`, `Inertia.js`, `Tailwind CSS 4`, `TypeScript` \
+Destaques: arquitetura limpa, componentes reutilizáveis e práticas modernas
+<br/>
+
+[<img align="left" height="94" width="94" alt="Ícone do VigiaSUS" src="./projetos/vigiasus.png"/>](https://github.com/carlos0ff/VigiaSUS)
+
+**API de análise de dados do SUS** \
+[**VigiaSUS**](https://github.com/carlos0ff/VigiaSUS) • Full-stack \
+Linguagens & Tecnologias: `Java`, `Neo4j`, `Angular`, `TypeScript`, `Docker` \
+Destaques: grafos ligando hospitais, profissionais, contratos e fornecedores para detectar irregularidades
+<br/>
+
+[<img align="left" height="94" width="94" alt="Ícone do CRUD Laravel" src="./projetos/crud-laravel.png"/>](https://github.com/carlos0ff/crud-laravel)
+
+**Aplicação CRUD** \
+[**crud-laravel**](https://github.com/carlos0ff/crud-laravel) • Full-stack \
+Linguagens & Tecnologias: `PHP`, `Laravel`, `Vue.js`, `Inertia.js`, `MySQL` \
+Destaques: arquitetura MVC, validação de dados e Eloquent ORM
+<br/>
+
+[<img align="left" height="94" width="94" alt="Ícone do MVC explicado" src="./projetos/mvc-explicado.png"/>](https://github.com/carlos0ff/mvc-explicado)
+
+**MVC explicado com um restaurante** \
+[**mvc-explicado**](https://github.com/carlos0ff/mvc-explicado) • Estudo \
+Linguagens & Tecnologias: `PHP`, `Laravel`, `Blade` \
+Destaques: Model, View e Controller na prática, com diagrama do caminho da requisição
+<br/>
+
+[<img align="left" height="94" width="94" alt="Ícone do PHP Tips" src="./projetos/php-tips.png"/>](https://github.com/carlos0ff/php-tips)
+
+**Estudos de PHP moderno** \
+[**php-tips**](https://github.com/carlos0ff/php-tips) • Estudo \
+Linguagens & Tecnologias: `PHP`, `Composer`, `PSR-4`, `PSR-7` \
+Destaques: orientação a objetos, padrões de projeto, banco de dados e APIs REST
+<br/>
+<br/>
+
+---|---|
 | 🧱 **[boilerplate-laravel](https://github.com/carlos0ff/boilerplate-laravel)** | Base full-stack moderna com **Laravel 13**, **PHP 8.5**, **Vue 3**, **Inertia**, **Tailwind 4** e **TypeScript**, com arquitetura limpa e componentes reutilizáveis. |
 | 🏥 **[VigiaSUS](https://github.com/carlos0ff/VigiaSUS)** | API de análise de dados do SUS baseada em **grafos**, que relaciona hospitais, profissionais, contratos e fornecedores para dar transparência e detectar irregularidades. |
 | 📝 **[crud-laravel](https://github.com/carlos0ff/crud-laravel)** | CRUD com **Laravel**, **Vue**, **Inertia** e **MySQL**: arquitetura MVC, validação de dados e Eloquent ORM. |
