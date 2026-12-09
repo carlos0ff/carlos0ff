@@ -6,6 +6,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/carlos0ff"><img src="https://img.shields.io/static/v1?label=Overview&message=Jos%C3%A9%20Carlos&color=f8efd4&style=for-the-badge&logo=GitHub" alt="Overview: José Carlos"></a>
+  <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dcarlos0ff%26abbreviated%3Dtrue&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Visualiza%C3%A7%C3%B5es&color=f8efd4&style=for-the-badge&logo=github" alt="Visualizações">
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/carlos0ff/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:carlosiilva66@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
   <a href="https://carlos0ff.dev/" target="_blank"><img src="https://img.shields.io/badge/Portfólio-1856ED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
@@ -46,6 +51,3 @@ Destaques: arquitetura MVC, validação de dados e Eloquent ORM
 
 ---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dcarlos0ff%26abbreviated%3Dtrue&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&labelColor=1a1b27&color=70a5fd&logo=github&logoColor=70a5fd&style=for-the-badge" alt="Visualizações do perfil">
-</p>
