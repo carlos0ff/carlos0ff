@@ -36,7 +36,7 @@ Destaques: grafos ligando hospitais, profissionais, contratos e fornecedores par
 [<img align="left" height="94" width="94" alt="Ícone do CRUD Laravel" src="./projetos/crud-laravel-icone.png"/>](https://github.com/carlos0ff/crud-laravel)
 
 **Aplicação CRUD** \
-[**crud-laravel**](https://github.com/carlos0ff/crud-laravel) • Full-stack \
+[**crud-laravel**](https://github.com/carlos0ff/laravel-crud) • Full-stack \
 Linguagens & Tecnologias: `PHP`, `Laravel`, `Vue.js`, `Inertia.js`, `MySQL` \
 Destaques: arquitetura MVC, validação de dados e Eloquent ORM
 <br/>
