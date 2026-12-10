@@ -32,12 +32,12 @@ Linguagens & Tecnologias: `Java`, `Neo4j`, `Angular`, `TypeScript`, `Docker` \
 Destaques: grafos ligando hospitais, profissionais, contratos e fornecedores para detectar irregularidades
 <br/>
 
-[<img align="left" height="94" width="94" alt="Ícone do CRUD Laravel" src="./projetos/crud-laravel-icone.png"/>](https://github.com/carlos0ff/crud-laravel)
+[<img align="left" height="94" width="94" alt="Ícone do Estrutura de Dados" src="./projetos/estrutura-de-dados-icone.png"/>](https://github.com/carlos0ff/estrutura_de_dados)
 
-**Aplicação CRUD** \
-[**crud-laravel**](https://github.com/carlos0ff/laravel-crud) • Full-stack \
-Linguagens & Tecnologias: `PHP`, `Laravel`, `Vue.js`, `Inertia.js`, `MySQL` \
-Destaques: arquitetura MVC, validação de dados e Eloquent ORM
+**Estruturas de dados e algoritmos** \
+[**estrutura_de_dados**](https://github.com/carlos0ff/estrutura_de_dados) • Acadêmico \
+Linguagens & Tecnologias: `C`, `PHP`, `Java` \
+Destaques: listas, pilhas, filas, árvores AVL, grafos com Dijkstra, tabelas hash e tries
 <br/>
 <br/>
 
