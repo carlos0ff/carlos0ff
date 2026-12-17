@@ -18,10 +18,10 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 
 [<img align="left" height="94" width="94" alt="Ícone do Boilerplate Laravel" src="./projetos/boilerplate-laravel-icone.png"/>](https://github.com/carlos0ff/boilerplate-laravel)
 
-**Boilerplate full-stack** \
-[**boilerplate-laravel**](https://github.com/carlos0ff/boilerplate-laravel) • Full-stack \
-Linguagens & Tecnologias: `PHP 8.5`, `Laravel 13`, `Vue 3`, `Inertia.js`, `Tailwind CSS 4`, `TypeScript` \
-Destaques: arquitetura limpa, componentes reutilizáveis e práticas modernas
+**Realizze — Gestão Financeira Pessoal** \
+[**realizze**](https://github.com/carlos0ff/realizze) • Full-stack \
+Linguagens & Tecnologias: `Laravel 13`, `Vue 3`, `Inertia.js`, `TypeScript`, `Tailwind CSS 4`, `PostgreSQL` \
+Destaques: Controle Financeiro, Planejamento de Gastos e Dashboards Interativos.
 <br/>
 
 [<img align="left" height="94" width="94" alt="Ícone do VigiaSUS" src="./projetos/vigiasus-icone.png"/>](https://github.com/carlos0ff/VigiaSUS)
