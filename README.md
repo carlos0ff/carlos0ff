@@ -35,7 +35,7 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 </p>
 
 <p>
-  <a href="https://github.com/carlos0ff/workfacilit-challenge"><picture><img align="left" width="94" height="94" alt="Ícone do WorkFacilit Challenge" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/9a1c83884ec921b8bf71d50655e919ad8383e7a5/projetos/icones/workfacilit-challenge.svg"></picture></a>
+  <a href="https://github.com/carlos0ff/workfacilit-challenge"><picture><img align="left" width="94" height="94" alt="Ícone do WorkFacilit Challenge" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/c263c3b13234628a8a7acc27aec4adae205250e6/projetos/icones/workfacilit-challenge.svg"></picture></a>
   <strong>WorkFacilit Challenge — Atendimento via WhatsApp</strong><br>
   <a href="https://github.com/carlos0ff/workfacilit-challenge"><strong>workfacilit-challenge</strong></a> • Desafio de backend<br>
   Linguagens &amp; Tecnologias: <code>PHP</code>, <code>Laravel</code>, <code>PostgreSQL</code>, <code>SQLite</code>, <code>PHPUnit</code><br>
@@ -44,7 +44,7 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 </p>
 
 <p>
-  <a href="https://github.com/carlos0ff/picpay-challenge"><picture><img align="left" width="94" height="94" alt="Ícone do PicPay Challenge" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/e72aeb77566747a04a775250ee4160a9acfd13d1/projetos/icones/picpay-challenge.svg"></picture></a>
+  <a href="https://github.com/carlos0ff/picpay-challenge"><picture><img align="left" width="94" height="94" alt="Ícone do PicPay Challenge" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/4c0caf24a39b9de0cd2feba01a7fedeab78bf6df/projetos/icones/picpay-challenge.svg"></picture></a>
   <strong>PicPay Challenge — Transferências entre carteiras digitais</strong><br>
   <a href="https://github.com/carlos0ff/picpay-challenge"><strong>picpay-challenge</strong></a> • Backend em planejamento<br>
   Tecnologias previstas: <code>PHP</code>, <code>Laravel</code>, <code>PostgreSQL</code>, <code>Docker</code>, <code>PHPUnit</code><br>
