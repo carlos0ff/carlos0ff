@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="94" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">PHP Tips — Editor de código animado</title>
+  <defs>
+    <linearGradient id="bg" x2=".8" y2="1">
+      <stop stop-color="#413581"/><stop offset="1" stop-color="#10132C"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      .code{animation:write 4.8s steps(8,end) infinite}
+      .cursor{animation:move 4.8s steps(8,end) infinite, blink 1.2s step-end infinite}
+      .word{animation:lift 4.8s ease-in-out infinite}
+      @keyframes write{0%,10%{stroke-dashoffset:40}52%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:40}}
+      @keyframes move{0%,10%{transform:translateX(-40px)}52%,85%{transform:translateX(0)}100%{transform:translateX(-40px)}}
+      @keyframes blink{50%{opacity:.12}}
+      @keyframes lift{0%,52%,75%,100%{transform:translateY(0)}61%{transform:translateY(-2px)}}
+    }
+  </style>
+  <rect x="1" y="1" width="98" height="98" rx="21" fill="url(#bg)"/>
+  <rect x="10" y="17" width="80" height="66" rx="10" fill="#12132E" stroke="#9490EB" stroke-width="2"/>
+  <path d="M11 32H89" stroke="#45457B" stroke-width="1.5"/>
+  <circle cx="20" cy="24.5" r="2.5" fill="#FF9761"/>
+  <circle cx="28" cy="24.5" r="2.5" fill="#A6A5FF"/>
+  <circle cx="36" cy="24.5" r="2.5" fill="#56DAC0"/>
+  <g class="word">
+    <g transform="translate(23 43) skewX(-12)" fill-rule="evenodd">
+      <path fill="#A6A5FF" d="M0 0H10Q18 0 18 8Q18 16 10 16H5V22H0ZM5 4V12H9Q13 12 13 8T9 4Z"/>
+      <path fill="#F1F3FF" d="M21-6H26V0H31Q38 0 38 7V16H33V7Q33 4 30 4H26V16H21Z"/>
+      <path transform="translate(41 0)" fill="#A6A5FF" d="M0 0H10Q18 0 18 8Q18 16 10 16H5V22H0ZM5 4V12H9Q13 12 13 8T9 4Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 69L25 72.5 21 76" stroke="#64E1C4"/>
+    <path class="code" d="M32 72.5H72" stroke="#64E1C4" stroke-dasharray="40 40"/>
+    <path class="cursor" d="M78 69V76" stroke="#FF974D"/>
+  </g>
+</svg>
