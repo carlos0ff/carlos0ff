@@ -16,7 +16,7 @@
 
 Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 
-[<img align="left" height="94" width="94" alt="Ícone do Boilerplate Laravel" src="./projetos/boilerplate-laravel-icone.png"/>](https://github.com/carlos0ff/boilerplate-laravel)
+[<img align="left" height="94" width="94" alt="Ícone da Realizze" src="./projetos/icones/realizze.svg"/>](https://github.com/carlos0ff/realizze)
 
 **Realizze — Gestão Financeira Pessoal** \
 [**realizze**](https://github.com/carlos0ff/realizze) • Full-stack \
@@ -24,7 +24,7 @@ Linguagens & Tecnologias: `Laravel 13`, `Vue 3`, `Inertia.js`, `TypeScript`, `Ta
 Destaques: Controle Financeiro, Planejamento de Gastos e Dashboards Interativos.
 <br/>
 
-[<img align="left" height="94" width="94" alt="Ícone do VigiaSUS" src="./projetos/vigiasus-icone.png"/>](https://github.com/carlos0ff/VigiaSUS)
+[<img align="left" height="94" width="94" alt="Ícone do VigiaSUS" src="./projetos/icones/vigiasus.svg"/>](https://github.com/carlos0ff/VigiaSUS)
 
 **API de análise de dados do SUS** \
 [**VigiaSUS**](https://github.com/carlos0ff/VigiaSUS) • Full-stack \
@@ -32,7 +32,7 @@ Linguagens & Tecnologias: `Java`, `Neo4j`, `Angular`, `TypeScript`, `Docker` \
 Destaques: grafos ligando hospitais, profissionais, contratos e fornecedores para detectar irregularidades
 <br/>
 
-[<img align="left" height="94" width="94" alt="Ícone do Estrutura de Dados" src="./projetos/estrutura-de-dados-icone.png"/>](https://github.com/carlos0ff/estrutura_de_dados)
+[<img align="left" height="94" width="94" alt="Ícone de Estrutura de Dados" src="./projetos/icones/estrutura-de-dados.svg"/>](https://github.com/carlos0ff/estrutura_de_dados)
 
 **Estruturas de dados e algoritmos** \
 [**estrutura_de_dados**](https://github.com/carlos0ff/estrutura_de_dados) • Acadêmico \
@@ -40,6 +40,16 @@ Linguagens & Tecnologias: `C`, `PHP`, `Java` \
 Destaques: listas, pilhas, filas, árvores AVL, grafos com Dijkstra, tabelas hash e tries
 <br/>
 <br/>
+
+### Projetos e tópicos relacionados
+
+<table>
+  <tr>
+    <td align="center" width="180"><a href="https://github.com/carlos0ff/laravel-crud"><img src="./projetos/icones/laravel-crud.svg" width="76" height="76" alt=""><br><strong>Laravel CRUD</strong></a></td>
+    <td align="center" width="180"><a href="https://github.com/carlos0ff/boilerplate-laravel"><img src="./projetos/icones/boilerplate-laravel.svg" width="76" height="76" alt=""><br><strong>Boilerplate Laravel</strong></a></td>
+    <td align="center" width="180"><a href="https://github.com/carlos0ff/estrutura_de_dados"><img src="./projetos/icones/grafos.svg" width="76" height="76" alt=""><br><strong>Grafos</strong></a></td>
+  </tr>
+</table>
 
 ## 📊 Estatísticas do GitHub
 

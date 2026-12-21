@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="Boilerplate Laravel" stroke-linejoin="round" stroke-linecap="round">
+<defs><linearGradient id="boilerplate-laravel-bg" x2="0.6" y2="1"><stop stop-color="#302331"/><stop offset="1" stop-color="#161825"/></linearGradient></defs>
+<style>@media(prefers-reduced-motion:no-preference){
+.a4_0{animation:a4_0 4s ease-in-out infinite}@keyframes a4_0{0%{transform:translateY(0px)}12%{transform:translateY(0px)}29%{transform:translateY(-8px)}50%{transform:translateY(-8px)}68%{transform:translateY(0px)}100%{transform:translateY(0px)}}
+.a4_1{animation:a4_1 4s ease-in-out infinite}@keyframes a4_1{0%{transform:translateY(0px)}8%{transform:translateY(0px)}24%{transform:translateY(-10px)}54%{transform:translateY(-10px)}70%{transform:translateY(0px)}100%{transform:translateY(0px)}}
+}</style>
+<rect x="1" y="1" width="98" height="98" rx="21" fill="url(#boilerplate-laravel-bg)"/><path d="M18 39L50 55L82 39V67L50 84L18 67Z" fill="#381D2E" stroke="#FF5144" stroke-width="4"/><path d="M50 55V83M18 39L50 24L82 39" fill="none" stroke="#FF5144" stroke-width="4"/><g class="a4_0"><path d="M18 39L50 23L82 39L50 55Z" fill="#4F2331" stroke="#FF9485" stroke-width="4"/></g><g class="a4_1"><path d="M18 31L50 15L82 31L50 47Z" fill="#FF5144" stroke="none" stroke-width="0"/><path d="M43 27L36 31L43 35M57 27L64 31L57 35M52 25L48 37" fill="none" stroke="#FFFFFF" stroke-width="3"/></g></svg>
