@@ -16,41 +16,32 @@
 
 Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 
-<table>
-  <tr>
-    <td align="center" valign="middle" width="122">
-      <a href="https://github.com/carlos0ff/realizze"><img width="94" height="94" alt="Ícone da Realizze" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/1ee6b90bc9c52a835d718363a4335311337c24e8/projetos/icones/realizze.svg"></a>
-    </td>
-    <td valign="middle">
-      <strong>Realizze — Gestão Financeira Pessoal</strong><br>
-      <a href="https://github.com/carlos0ff/realizze"><strong>realizze</strong></a> • Full-stack<br>
-      Linguagens &amp; Tecnologias: <code>Laravel 13</code>, <code>Vue 3</code>, <code>Inertia.js</code>, <code>TypeScript</code>, <code>Tailwind CSS 4</code>, <code>PostgreSQL</code><br>
-      Destaques: Controle Financeiro, Planejamento de Gastos e Dashboards Interativos.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle" width="122">
-      <a href="https://github.com/carlos0ff/VigiaSUS"><img width="94" height="94" alt="Ícone do VigiaSUS" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/1ee6b90bc9c52a835d718363a4335311337c24e8/projetos/icones/vigiasus.svg"></a>
-    </td>
-    <td valign="middle">
-      <strong>API de análise de dados do SUS</strong><br>
-      <a href="https://github.com/carlos0ff/VigiaSUS"><strong>VigiaSUS</strong></a> • Full-stack<br>
-      Linguagens &amp; Tecnologias: <code>Java</code>, <code>Neo4j</code>, <code>Angular</code>, <code>TypeScript</code>, <code>Docker</code><br>
-      Destaques: grafos ligando hospitais, profissionais, contratos e fornecedores para detectar irregularidades
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle" width="122">
-      <a href="https://github.com/carlos0ff/mydrugs"><img width="94" height="94" alt="Ícone do MyDrugs" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/f4ff45eb124845f96f3e794e1c706b0aaf086c74/projetos/icones/mydrugs.svg"></a>
-    </td>
-    <td valign="middle">
-      <strong>MyDrugs — Loja virtual fictícia</strong><br>
-      <a href="https://github.com/carlos0ff/mydrugs"><strong>mydrugs</strong></a> • Projeto de estudo<br>
-      Exercício de desenvolvimento web inspirado na série <em>Como Vender Drogas Online (Rápido)</em>, da Netflix.<br>
-      A loja é uma simulação sem vendas, pagamentos ou entregas reais.
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/carlos0ff/realizze"><picture><img align="left" width="94" height="94" alt="Ícone da Realizze" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/1ee6b90bc9c52a835d718363a4335311337c24e8/projetos/icones/realizze.svg"></picture></a>
+  <strong>Realizze — Gestão Financeira Pessoal</strong><br>
+  <a href="https://github.com/carlos0ff/realizze"><strong>realizze</strong></a> • Full-stack<br>
+  Linguagens &amp; Tecnologias: <code>Laravel 13</code>, <code>Vue 3</code>, <code>Inertia.js</code>, <code>TypeScript</code>, <code>Tailwind CSS 4</code>, <code>PostgreSQL</code><br>
+  Destaques: Controle Financeiro, Planejamento de Gastos e Dashboards Interativos.
+  <br clear="left">
+</p>
+
+<p>
+  <a href="https://github.com/carlos0ff/VigiaSUS"><picture><img align="left" width="94" height="94" alt="Ícone do VigiaSUS" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/1ee6b90bc9c52a835d718363a4335311337c24e8/projetos/icones/vigiasus.svg"></picture></a>
+  <strong>API de análise de dados do SUS</strong><br>
+  <a href="https://github.com/carlos0ff/VigiaSUS"><strong>VigiaSUS</strong></a> • Full-stack<br>
+  Linguagens &amp; Tecnologias: <code>Java</code>, <code>Neo4j</code>, <code>Angular</code>, <code>TypeScript</code>, <code>Docker</code><br>
+  Destaques: grafos ligando hospitais, profissionais, contratos e fornecedores para detectar irregularidades
+  <br clear="left">
+</p>
+
+<p>
+  <a href="https://github.com/carlos0ff/mydrugs"><picture><img align="left" width="94" height="94" alt="Ícone do MyDrugs" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/f4ff45eb124845f96f3e794e1c706b0aaf086c74/projetos/icones/mydrugs.svg"></picture></a>
+  <strong>MyDrugs — Loja virtual fictícia</strong><br>
+  <a href="https://github.com/carlos0ff/mydrugs"><strong>mydrugs</strong></a> • Projeto de estudo<br>
+  Exercício de desenvolvimento web inspirado na série <em>Como Vender Drogas Online (Rápido)</em>, da Netflix.<br>
+  A loja é uma simulação sem vendas, pagamentos ou entregas reais.
+  <br clear="left">
+</p>
 
 ## 📊 Estatísticas do GitHub
 
