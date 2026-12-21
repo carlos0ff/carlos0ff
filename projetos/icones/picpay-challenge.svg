@@ -1,9 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="94" height="94" viewBox="0 0 94 94" role="img" aria-label="PicPay">
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .square { transform-origin: 368.5px 167.25px; animation: turn 7.2s ease-in-out infinite; }
+    .letter { animation: rise 7.2s ease-in-out infinite; }
+    @keyframes turn { 0%, 65% { transform: rotate(0); } 95%, 100% { transform: rotate(90deg); } }
+    @keyframes rise { 0%, 65%, 98%, 100% { transform: translateY(0); } 81% { transform: translateY(-15px); } }
+  }
+</style>
 
 <g class="symbol">
   <g transform="translate(1 1) scale(.1796875)">
     <rect width="512" height="512" rx="110" fill="#fff"/>
-    <path fill="#1ec060" fill-rule="evenodd" d="M95 215.5H143V280H207.5A32.25 32.25 0 0 0 207.5 215.5H143V167.5H207.5A80.25 80.25 0 0 1 207.5 328H143V392.5H95ZM320.5 119H416.5V215.5H320.5ZM336.5 135V199.5H400.5V135ZM352.5 151H384.5V183.5H352.5Z"/>
+    <path class="letter" fill="#1ec060" fill-rule="evenodd" d="M95 215.5H143V280H207.5A32.25 32.25 0 0 0 207.5 215.5H143V167.5H207.5A80.25 80.25 0 0 1 207.5 328H143V392.5H95Z"/>
+    <path class="square" fill="#1ec060" fill-rule="evenodd" d="M320.5 119H416.5V215.5H320.5ZM336.5 135V199.5H400.5V135ZM352.5 151H384.5V183.5H352.5Z"/>
   </g>
 </g>
 </svg>
