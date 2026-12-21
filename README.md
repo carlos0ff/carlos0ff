@@ -54,18 +54,7 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 
 ## 📊 Estatísticas do GitHub
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=carlos0ff&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&locale=pt-br&count_private=true&card_width=495&border_radius=10" alt="Estatísticas gerais do GitHub de José Carlos">
-  <img width="49%" src="https://streak-stats.demolab.com/?user=carlos0ff&theme=tokyonight&hide_border=true&locale=pt_BR&border_radius=10" alt="Sequência atual e maior sequência de contribuições">
-</p>
-
-<p align="center">
-  <img width="99%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=carlos0ff&layout=compact&langs_count=8&card_width=820&theme=tokyonight&hide_border=true&locale=pt-br&border_radius=10" alt="Oito linguagens mais usadas nos repositórios">
-</p>
-
-<p align="center">
-  <img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Histórico de contribuições nos últimos 12 meses">
-</p>
+<p align="center"><img width="35.4%" src="https://github-readme-stats-fast.vercel.app/api?username=carlos0ff&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"><img width="26.9%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=carlos0ff&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"><img width="37.6%" src="https://streak-stats.demolab.com/?user=carlos0ff&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"><br><img width="99.9%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Resumo de contribuições no GitHub"></p>
 
 ---
 
