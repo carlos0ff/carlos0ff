@@ -1,11 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="MYDRUGS" stroke-linejoin="round" stroke-linecap="round">
-<defs><linearGradient id="mydrugs-bg" x2="0.6" y2="1"><stop stop-color="#2B1B52"/><stop offset="1" stop-color="#0A0B10"/></linearGradient></defs>
-<style>@media(prefers-reduced-motion:no-preference){
-.a3_0{animation:a3_0 4s ease-in-out infinite}@keyframes a3_0{0%{transform:translateX(0px)}12%{transform:translateX(0px)}28%{transform:translateX(-10px)}49%{transform:translateX(-10px)}62%{transform:translateX(1px)}69%{transform:translateX(0px)}100%{transform:translateX(0px)}}
-.a3_1{animation:a3_1 4s ease-in-out infinite}@keyframes a3_1{0%{transform:translateX(0px)}12%{transform:translateX(0px)}28%{transform:translateX(10px)}49%{transform:translateX(10px)}62%{transform:translateX(-1px)}69%{transform:translateX(0px)}100%{transform:translateX(0px)}}
-.a3_2{animation:a3_2 4s ease-in-out infinite}@keyframes a3_2{0%{transform:scale(0)}24%{transform:scale(0)}32%{transform:scale(1)}43%{transform:scale(0)}100%{transform:scale(0)}}
-.a3_3{animation:a3_3 4s ease-in-out infinite}@keyframes a3_3{0%{transform:rotate(-44deg)}12%{transform:rotate(-51deg)}30%{transform:rotate(-36deg)}49%{transform:rotate(-36deg)}65%{transform:rotate(-47deg)}75%{transform:rotate(-44deg)}100%{transform:rotate(-44deg)}}
-.a3_4{animation:a3_4 4s ease-in-out infinite}@keyframes a3_4{0%{transform:scale(0)}38%{transform:scale(0)}46%{transform:scale(1)}57%{transform:scale(0)}100%{transform:scale(0)}}
-.a3_5{animation:a3_5 4s ease-in-out infinite}@keyframes a3_5{0%{transform:scale(0)}46%{transform:scale(0)}54%{transform:scale(1)}65%{transform:scale(0)}100%{transform:scale(0)}}
-}</style>
-<rect x="1" y="1" width="98" height="98" rx="21" fill="url(#mydrugs-bg)"/><g transform="translate(50 50)"><g class="a3_3"><g class="a3_0"><path d="M-2 -17H-20A17 17 0 0 0 -20 17H-2Z" fill="#9766FF" stroke="none" stroke-width="0"/><path d="M-30 -6Q-27 -12 -19 -12H-11" fill="none" stroke="#EDE9FE" stroke-width="2.4"/></g><g class="a3_1"><path d="M2 -17H20A17 17 0 0 1 20 17H2Z" fill="#EDE9FE" stroke="none" stroke-width="0"/><path d="M18 -7V7M11 0H25" fill="none" stroke="#6D28D9" stroke-width="4.4"/></g><g transform="translate(0 0)"><g class="a3_2"><path d="M0 -8 Q1 -1 8 0 Q1 1 0 8 Q-1 1 -8 0 Q-1 -1 0 -8Z" fill="#EDE9FE" stroke="none" stroke-width="0"/></g></g></g></g><g transform="translate(19 26)"><g class="a3_4"><path d="M0 -6 Q1 -1 6 0 Q1 1 0 6 Q-1 1 -6 0 Q-1 -1 0 -6Z" fill="#9766FF" stroke="none" stroke-width="0"/></g></g><g transform="translate(80 72)"><g class="a3_5"><path d="M0 -5 Q1 -1 5 0 Q1 1 0 5 Q-1 1 -5 0 Q-1 -1 0 -5Z" fill="#EDE9FE" stroke="none" stroke-width="0"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="94" viewBox="0 0 100 100" role="img" aria-label="MyDrugs">
+  <defs>
+    <linearGradient id="night" x2=".6" y2="1">
+      <stop stop-color="#2B1B52"/>
+      <stop offset="1" stop-color="#0A0B10"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .spark { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .cream { animation: openLeft 4s ease-in-out infinite }
+      .red { animation: openRight 4s ease-in-out infinite }
+      .spark { animation: flash 4s ease-in-out infinite }
+    }
+    @keyframes openLeft {
+      0%, 15%, 68%, 100% { transform: translate(0,0) }
+      32%, 49% { transform: translate(-7px,4.7px) }
+    }
+    @keyframes openRight {
+      0%, 15%, 68%, 100% { transform: translate(0,0) }
+      32%, 49% { transform: translate(7px,-4.7px) }
+    }
+    @keyframes flash {
+      0%, 29%, 53%, 100% { opacity: 0; transform: scale(0) }
+      40% { opacity: 1; transform: scale(1) }
+    }
+  </style>
+  <rect x="1" y="1" width="98" height="98" rx="21" fill="url(#night)"/>
+  <g transform="translate(53 48)">
+    <path class="spark" fill="#FFE9BD" d="M0 -6Q1 -1 5 0Q1 1 0 6Q-1 1 -5 0Q-1 -1 0 -6"/>
+  </g>
+  <g class="red">
+    <g transform="translate(8.56 11.3) scale(.056)">
+      <path fill="#E30613" d="M573 433L906 209C1080 94 1330 176 1375 402C1402 537 1340 650 1246 713L910 945Z"/>
+      <path fill="#B7100D" d="M870 801L1222 565Q1321 505 1375 402C1402 537 1340 650 1246 713L910 945Z"/>
+      <path fill="#F1EEFF" d="M800 341C860 275 980 187 1110 220C1165 236 1152 261 1107 245C994 213 859 317 800 343ZM1172 264A16 16 0 1 0 1204 264A16 16 0 1 0 1172 264Z"/>
+    </g>
+  </g>
+  <g class="cream">
+    <g transform="translate(8.56 11.3) scale(.056)">
+      <path fill="#F6DBA9" d="M225 670L568 435C622 395 976 854 917 941L570 1173C456 1251 315 1237 214 1161C67 1050 53 790 225 670Z"/>
+      <path fill="#D6BF91" d="M214 1161Q325 1160 419 1102L886 790Q944 910 917 941L570 1173C456 1251 315 1237 214 1161Z"/>
+      <path fill="#FDE6BD" d="M225 780C314 774 361 927 365 1016C368 1135 262 1164 199 1112C113 1041 94 791 225 780Z"/>
+    </g>
+  </g>
+</svg>
