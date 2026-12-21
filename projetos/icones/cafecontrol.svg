@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="94" viewBox="0 0 100 100" role="img" aria-label="CafeControl">
+  <rect x="1" y="1" width="98" height="98" rx="21" fill="#082E30"/>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      .steam{stroke-dasharray:65 65;animation:steam 3s linear infinite}
+      .bar{transform-box:fill-box;transform-origin:bottom;animation:grow 3.6s ease-in-out infinite}
+    }
+    @keyframes steam{0%{opacity:0;stroke-dashoffset:65}28%,65%{opacity:1}100%{opacity:0;stroke-dashoffset:-65}}
+    @keyframes grow{0%,100%{transform:scaleY(1)}45%{transform:scaleY(.4)}}
+  </style>
+  <g stroke="#68F0BA" stroke-linecap="round" fill="none" stroke-width="3.5">
+    <path class="steam" pathLength="100" d="M33 32C25 24 39 23 32 15" style="animation-delay:-1s"/>
+    <path class="steam" pathLength="100" d="M46 31C37 22 53 20 45 10" style="animation-delay:-2s"/>
+    <path class="steam" pathLength="100" d="M59 32C51 24 65 23 58 15"/>
+  </g>
+  <path d="M67 44C91 36 91 65 65 64" fill="none" stroke="#EEFFF9" stroke-width="6"/>
+  <path fill="#EEFFF9" d="M18 38H74C74 62 69 75 46 75S18 62 18 38Z"/>
+  <rect x="15" y="79" width="67" height="5" rx="2.5" fill="#42E695"/>
+  <g fill="#096458">
+    <rect class="bar" x="32" y="56" width="6" height="8" rx="2"/>
+    <rect class="bar" x="43" y="51" width="6" height="13" rx="2" style="animation-delay:-.45s"/>
+    <rect class="bar" x="54" y="45" width="6" height="19" rx="2" style="animation-delay:-.9s"/>
+  </g>
+</svg>
