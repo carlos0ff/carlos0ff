@@ -70,6 +70,15 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
   <br clear="left">
 </p>
 
+<p>
+  <a href="https://github.com/carlos0ff/php-tips"><picture><img align="left" width="94" height="94" alt="Ícone do PHP Tips" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/0c15db6b7c1eb2bb2c5cf26f921e0368a2b49067/projetos/icones/php-tips.svg"></picture></a>
+  <strong>PHP Tips — PHP puro, do Composer ao MVC</strong><br>
+  <a href="https://github.com/carlos0ff/php-tips"><strong>php-tips</strong></a> • Projeto de estudo<br>
+  Linguagens &amp; Tecnologias: <code>PHP 8.4</code>, <code>Composer</code>, <code>MySQL</code>, <code>PHPMailer</code>, <code>CoffeeCode Router</code><br>
+  Destaques: CRUD com Data Layer, envio de e-mails e roteamento em MVC.
+  <br clear="left">
+</p>
+
 ## 📊 Estatísticas do GitHub
 
 <p align="center"><img width="35.4%" src="https://github-readme-stats-fast.vercel.app/api?username=carlos0ff&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"><img width="26.9%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=carlos0ff&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"><img width="37.6%" src="https://streak-stats.demolab.com/?user=carlos0ff&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"><br><img width="99.9%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Resumo de contribuições no GitHub"></p>
