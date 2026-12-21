@@ -79,6 +79,15 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
   <br clear="left">
 </p>
 
+<p>
+  <a href="https://github.com/carlos0ff/estrutura_de_dados"><picture><img align="left" width="94" height="94" alt="Ícone de Estrutura de Dados" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/d467ff1db0e2eeff7303d2cd533ef6e225d0ba96/projetos/icones/estrutura-de-dados-arvore.svg"></picture></a>
+  <strong>Estrutura de Dados — Listas, árvores e grafos</strong><br>
+  <a href="https://github.com/carlos0ff/estrutura_de_dados"><strong>estrutura_de_dados</strong></a> • Projeto acadêmico<br>
+  Linguagens &amp; Tecnologias: <code>C</code>, <code>PHP</code>, <code>Java</code><br>
+  Destaques: exercícios de busca binária, divisão e conquista e análise de algoritmos.
+  <br clear="left">
+</p>
+
 ## 📊 Estatísticas do GitHub
 
 <p align="center"><img width="35.4%" src="https://github-readme-stats-fast.vercel.app/api?username=carlos0ff&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"><img width="26.9%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=carlos0ff&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"><img width="37.6%" src="https://streak-stats.demolab.com/?user=carlos0ff&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"><br><img width="99.9%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Resumo de contribuições no GitHub"></p>
