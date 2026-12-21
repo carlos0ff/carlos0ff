@@ -43,6 +43,24 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
   <br clear="left">
 </p>
 
+<p>
+  <a href="https://github.com/carlos0ff/cafecontrol"><picture><img align="left" width="94" height="94" alt="Ícone do CafeControl" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/f9f7c87f3c38a510d4e0769a3c3ce1b923fa85b8/projetos/icones/cafecontrol.svg"></picture></a>
+  <strong>CafeControl — Controle de finanças pessoais</strong><br>
+  <a href="https://github.com/carlos0ff/cafecontrol"><strong>cafecontrol</strong></a> • Projeto de estudo da Formação PHP<br>
+  Linguagens &amp; Tecnologias: <code>PHP</code>, <code>MySQL</code>, <code>PDO</code>, <code>Composer</code>, <code>JavaScript</code><br>
+  Projeto para organizar contas a pagar e receber, acompanhar vencimentos e prever o saldo mensal.
+  <br clear="left">
+</p>
+
+<p>
+  <a href="https://github.com/carlos0ff/workfacilit-challenge"><picture><img align="left" width="94" height="94" alt="Ícone do WorkFacilit Tech Challenge" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/633a78075ef2dc7a6faf9741dd56ca196a66569a/projetos/icones/workfacilit-challenge.svg"></picture></a>
+  <strong>WorkFacilit Tech Challenge — Atendimento via WhatsApp</strong><br>
+  <a href="https://github.com/carlos0ff/workfacilit-challenge"><strong>workfacilit-challenge</strong></a> • Desafio de backend<br>
+  Linguagens &amp; Tecnologias: <code>PHP</code>, <code>Laravel</code>, <code>PostgreSQL</code>, <code>SQLite</code>, <code>PHPUnit</code><br>
+  Desafio de API para classificar mensagens, evitar duplicidades e distribuir atendimentos entre filas.
+  <br clear="left">
+</p>
+
 ## 📊 Estatísticas do GitHub
 
 <p align="center"><img width="35.4%" src="https://github-readme-stats-fast.vercel.app/api?username=carlos0ff&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"><img width="26.9%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=carlos0ff&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"><img width="37.6%" src="https://streak-stats.demolab.com/?user=carlos0ff&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"><br><img width="99.9%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Resumo de contribuições no GitHub"></p>
