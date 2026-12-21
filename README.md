@@ -26,16 +26,16 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 </p>
 
 <p>
-  <a href="https://github.com/carlos0ff/VigiaSUS"><picture><img align="left" width="94" height="94" alt="Ícone do VigiaSUS" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/1ee6b90bc9c52a835d718363a4335311337c24e8/projetos/icones/vigiasus.svg"></picture></a>
-  <strong>API de análise de dados do SUS</strong><br>
-  <a href="https://github.com/carlos0ff/VigiaSUS"><strong>VigiaSUS</strong></a> • Full-stack<br>
-  Linguagens &amp; Tecnologias: <code>Java</code>, <code>Neo4j</code>, <code>Angular</code>, <code>TypeScript</code>, <code>Docker</code><br>
-  Destaques: grafos ligando hospitais, profissionais, contratos e fornecedores para detectar irregularidades
+  <a href="https://github.com/carlos0ff/picpay-challenge"><picture><img align="left" width="94" height="94" alt="Ícone do PicPay Challenge" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/359b49789236f97698ace2f2afc3d8c4c2272dbe/projetos/icones/picpay-challenge.svg"></picture></a>
+  <strong>PicPay Challenge — Transferências entre carteiras digitais</strong><br>
+  <a href="https://github.com/carlos0ff/picpay-challenge"><strong>picpay-challenge</strong></a> • Backend em planejamento<br>
+  Tecnologias previstas: <code>PHP</code>, <code>Laravel</code>, <code>PostgreSQL</code>, <code>Docker</code>, <code>PHPUnit</code><br>
+  Proposta: API REST com validação de saldo, autorização externa e transferências atômicas.
   <br clear="left">
 </p>
 
 <p>
-  <a href="https://github.com/carlos0ff/workfacilit-challenge"><picture><img align="left" width="94" height="94" alt="Ícone do WorkFacilit Challenge" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/c263c3b13234628a8a7acc27aec4adae205250e6/projetos/icones/workfacilit-challenge.svg"></picture></a>
+  <a href="https://github.com/carlos0ff/workfacilit-challenge"><picture><img align="left" width="94" height="94" alt="Ícone do WorkFacilit Challenge" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/c69426fba8b99e1955482aaf7cad73a7c9a18e12/projetos/icones/workfacilit-challenge.svg"></picture></a>
   <strong>WorkFacilit Challenge — Atendimento via WhatsApp</strong><br>
   <a href="https://github.com/carlos0ff/workfacilit-challenge"><strong>workfacilit-challenge</strong></a> • Desafio de backend<br>
   Linguagens &amp; Tecnologias: <code>PHP</code>, <code>Laravel</code>, <code>PostgreSQL</code>, <code>SQLite</code>, <code>PHPUnit</code><br>
@@ -44,7 +44,7 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 </p>
 
 <p>
-  <a href="https://github.com/carlos0ff/futuredata"><picture><img align="left" width="94" height="94" alt="Ícone do FutureData" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/1944138824c3a0248688330f93145faf31316cbe/projetos/icones/futuredata.svg"></picture></a>
+  <a href="https://github.com/carlos0ff/futuredata"><picture><img align="left" width="94" height="94" alt="Ícone do FutureData" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/d173815627977d03014ab5622b6df67896b368b6/projetos/icones/futuredata.svg"></picture></a>
   <strong>FutureData — Gestão de assistência técnica</strong><br>
   <a href="https://github.com/carlos0ff/futuredata"><strong>futuredata</strong></a> • Full-stack<br>
   Linguagens &amp; Tecnologias: <code>Laravel 13</code>, <code>Alpine.js</code>, <code>Tailwind CSS 4</code>, <code>MySQL</code>, <code>Vite</code>, <code>Docker</code><br>
