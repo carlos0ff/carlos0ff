@@ -35,11 +35,11 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 </p>
 
 <p>
-  <a href="https://github.com/carlos0ff/mydrugs"><picture><img align="left" width="94" height="94" alt="Ícone do MyDrugs" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/f4ff45eb124845f96f3e794e1c706b0aaf086c74/projetos/icones/mydrugs.svg"></picture></a>
-  <strong>MyDrugs — Loja virtual fictícia</strong><br>
-  <a href="https://github.com/carlos0ff/mydrugs"><strong>mydrugs</strong></a> • Projeto de estudo<br>
-  Exercício de desenvolvimento web inspirado na série <em>Como Vender Drogas Online (Rápido)</em>, da Netflix.<br>
-  A loja é uma simulação sem vendas, pagamentos ou entregas reais.
+  <a href="https://github.com/carlos0ff/workfacilit-challenge"><picture><img align="left" width="94" height="94" alt="Ícone do WorkFacilit Challenge" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/9a1c83884ec921b8bf71d50655e919ad8383e7a5/projetos/icones/workfacilit-challenge.svg"></picture></a>
+  <strong>WorkFacilit Challenge — Atendimento via WhatsApp</strong><br>
+  <a href="https://github.com/carlos0ff/workfacilit-challenge"><strong>workfacilit-challenge</strong></a> • Desafio de backend<br>
+  Linguagens &amp; Tecnologias: <code>PHP</code>, <code>Laravel</code>, <code>PostgreSQL</code>, <code>SQLite</code>, <code>PHPUnit</code><br>
+  Desafio de API para classificar mensagens, evitar duplicidades e distribuir atendimentos entre filas.
   <br clear="left">
 </p>
 
@@ -54,7 +54,18 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 
 ## 📊 Estatísticas do GitHub
 
-<p align="center"><img width="35.4%" src="https://github-readme-stats-fast.vercel.app/api?username=carlos0ff&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"><img width="26.9%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=carlos0ff&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"><img width="37.6%" src="https://streak-stats.demolab.com/?user=carlos0ff&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"><br><img width="99.9%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Resumo de contribuições no GitHub"></p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=carlos0ff&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&locale=pt-br&count_private=true&card_width=495&border_radius=10" alt="Estatísticas gerais do GitHub de José Carlos">
+  <img width="49%" src="https://streak-stats.demolab.com/?user=carlos0ff&theme=tokyonight&hide_border=true&locale=pt_BR&border_radius=10" alt="Sequência atual e maior sequência de contribuições">
+</p>
+
+<p align="center">
+  <img width="99%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=carlos0ff&layout=compact&langs_count=8&card_width=820&theme=tokyonight&hide_border=true&locale=pt-br&border_radius=10" alt="Oito linguagens mais usadas nos repositórios">
+</p>
+
+<p align="center">
+  <img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlos0ff&theme=tokyonight" alt="Histórico de contribuições nos últimos 12 meses">
+</p>
 
 ---
 
