@@ -16,7 +16,7 @@
 
 Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 
-[<img align="left" height="94" width="94" alt="Ícone da Realizze" src="./projetos/icones/realizze.svg"/>](https://github.com/carlos0ff/realizze)
+[<img align="left" height="94" width="94" alt="Ícone da Realizze" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/1ee6b90bc9c52a835d718363a4335311337c24e8/projetos/icones/realizze.svg"/>](https://github.com/carlos0ff/realizze)
 
 **Realizze — Gestão Financeira Pessoal** \
 [**realizze**](https://github.com/carlos0ff/realizze) • Full-stack \
@@ -24,7 +24,7 @@ Linguagens & Tecnologias: `Laravel 13`, `Vue 3`, `Inertia.js`, `TypeScript`, `Ta
 Destaques: Controle Financeiro, Planejamento de Gastos e Dashboards Interativos.
 <br/>
 
-[<img align="left" height="94" width="94" alt="Ícone do VigiaSUS" src="./projetos/icones/vigiasus.svg"/>](https://github.com/carlos0ff/VigiaSUS)
+[<img align="left" height="94" width="94" alt="Ícone do VigiaSUS" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/1ee6b90bc9c52a835d718363a4335311337c24e8/projetos/icones/vigiasus.svg"/>](https://github.com/carlos0ff/VigiaSUS)
 
 **API de análise de dados do SUS** \
 [**VigiaSUS**](https://github.com/carlos0ff/VigiaSUS) • Full-stack \
