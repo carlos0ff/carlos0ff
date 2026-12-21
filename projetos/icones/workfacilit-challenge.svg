@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="94" height="94" viewBox="0 0 94 94" role="img" aria-label="WorkFacilit">
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .symbol { animation: glide 7.2s ease-in-out infinite; }
+    .wing { animation: extend 7.2s ease-in-out infinite; }
+    @keyframes glide { 0%, 35%, 100% { transform: translate(0,0); } 16% { transform: translate(1px,-3px); } }
+    @keyframes extend { 0%, 34%, 100% { transform: translateX(0); } 19% { transform: translateX(70px); } }
+  }
+</style>
 <rect x="1" y="1" width="92" height="92" rx="20" fill="#102638"/>
 <defs>
   <linearGradient id="silver" x1=".3" y1=".25" x2=".6" y2=".8"><stop stop-color="#fff"/><stop offset="1" stop-color="#9d9d9d"/></linearGradient>
@@ -10,7 +18,7 @@
     <path fill="url(#silver)" d="M26 55H205Q340 55 395 183L578 609 737 234 898 617 649 1196C623 1257 535 1258 509 1197Z"/>
     <path fill="#000" opacity=".24" d="M695 334L737 234 898 617 856 714Z"/>
     <path fill="url(#aqua)" d="M661 55H832Q970 55 1028 185L1358 954Q1371 984 1357 1016L1282 1193C1255 1256 1169 1257 1141 1194Z"/>
-    <path fill="url(#bar)" d="M1103 55H1768L1741 118Q1678 272 1534 272H1194Z"/>
+    <path class="wing" fill="url(#bar)" d="M1103 55H1768L1741 118Q1678 272 1534 272H1194Z"/>
     <path fill="url(#silver)" d="M1250 404H1504L1378 709Z"/>
   </g>
 </g>
