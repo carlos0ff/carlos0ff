@@ -32,7 +32,7 @@ Linguagens & Tecnologias: `Java`, `Neo4j`, `Angular`, `TypeScript`, `Docker` \
 Destaques: grafos ligando hospitais, profissionais, contratos e fornecedores para detectar irregularidades
 <br/>
 
-[<img align="left" height="94" width="94" alt="Ícone do MyDrugs" src="./projetos/icones/mydrugs.svg"/>](https://github.com/carlos0ff/mydrugs)
+[<img align="left" height="94" width="94" alt="Ícone do MyDrugs" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/f4ff45eb124845f96f3e794e1c706b0aaf086c74/projetos/icones/mydrugs.svg"/>](https://github.com/carlos0ff/mydrugs)
 
 **MyDrugs — Loja virtual fictícia** \
 [**mydrugs**](https://github.com/carlos0ff/mydrugs) • Projeto de estudo \
