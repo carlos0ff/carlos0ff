@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="94" viewBox="0 0 100 100" role="img" aria-label="PicPay Challenge — pagamento recebido">
+  <defs>
+    <linearGradient id="night" x2=".7" y2="1">
+      <stop stop-color="#075540"/><stop offset="1" stop-color="#031e19"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".55" y2="1">
+      <stop stop-color="#65ffc0"/><stop offset="1" stop-color="#00ca78"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .coin { animation: deposit 4.6s ease-in-out infinite }
+      .wallet { animation: settle 4.6s ease-in-out infinite }
+      .check { animation: confirm 4.6s ease-in-out infinite }
+      @keyframes deposit {
+        0%,24%,100% { transform: translateY(0) }
+        34% { transform: translateY(-4px) }
+        49%,79% { transform: translateY(32px) }
+      }
+      @keyframes settle {
+        0%,43%,58%,100% { transform: translateY(0) }
+        49% { transform: translateY(3px) }
+      }
+      @keyframes confirm {
+        0%,44%,88%,100% { opacity:0; transform:scale(.5) }
+        53% { opacity:1; transform:scale(1.12) }
+        60%,79% { opacity:1; transform:scale(1) }
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="98" height="98" rx="21" fill="url(#night)"/>
+  <path d="M17 51V41Q17 34 25 32L67 24Q76 22 76 31V54Z" fill="#99f9c9"/>
+  <path d="M21 43Q21 38 27 37L69 29Q71 29 71 32V46Z" fill="#087052"/>
+  <g class="coin">
+    <circle cx="49" cy="31" r="16" fill="#dc8b24"/>
+    <circle cx="49" cy="29" r="16" fill="#ffda78"/>
+    <circle cx="49" cy="29" r="13" fill="none" stroke="#edac3c" stroke-width="1.5"/>
+    <path d="M54 24Q52 22 49 22C42 22 42 28 49 29S56 36 49 36Q46 36 43 34M49 20V22M49 36V38" fill="none" stroke="#855214" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g class="wallet">
+    <rect x="17" y="41" width="64" height="40" rx="8" fill="url(#mint)"/>
+    <path d="M26 70H40" stroke="#008955" stroke-width="3" stroke-linecap="round"/>
+    <rect x="54" y="50" width="32" height="22" rx="7" fill="#01382e" stroke="#81ffc8" stroke-width="1.6"/>
+    <circle cx="63" cy="61" r="3" fill="#62f9ac"/>
+    <g transform="translate(70 61)">
+      <g class="check">
+        <rect x="-14" y="-9" width="28" height="18" rx="6" fill="#01382e"/>
+        <path d="M-6 0L-2 4 6-4" fill="none" stroke="#e5fff4" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+      </g>
+    </g>
+  </g>
+</svg>
