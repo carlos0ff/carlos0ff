@@ -1,18 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="94" height="94" viewBox="0 0 186 186" role="img" aria-label="Realizze">
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="94" viewBox="0 0 512 512" role="img" aria-label="Realizze">
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .symbol { animation: pulse 3.6s ease-in-out infinite; }
+      .progress { animation: fill-ring 4s ease-in-out infinite; }
     }
-    @keyframes pulse {
-      0%, 40%, 100% { transform: scale(1); }
-      15% { transform: scale(1.08); }
-      27% { transform: scale(.98); }
+    @keyframes fill-ring {
+      0%, 75%, 100% { stroke-dashoffset: 0; }
+      32% { stroke-dashoffset: 18; }
     }
   </style>
-  <rect x="1.86" y="1.86" width="182.28" height="182.28" rx="39.06" fill="#00865B"/>
-  <g transform="translate(93 93)">
-    <g class="symbol">
-      <path transform="translate(-93 -93)" fill="#FFFFFF" d="M86 36L104.5 40.6V46C115 47.2 124 51.3 132.5 58.5L119 76.8C111 70.6 100 67 91 67C85 67 81.5 69.3 81.5 73C81.5 77.7 86.7 78.8 101 81.4C124.1 85.6 134.5 94.5 134.5 110.9C134.5 127.5 124.1 138 104.5 141.3V151L86 148.6V141.4C72.7 140.1 61.5 135 53.6 127.5L66.6 108.3C74 115.7 86 120.6 97.5 120.6C105.1 120.6 109.9 118.3 109.9 114.1C109.9 109.3 104.2 107.7 90.4 105.2C67 101 56.7 92.9 56.7 75.7C56.7 59.9 67.5 48.8 86 46Z"/>
-    </g>
+  <rect x="5" y="5" width="502" height="502" rx="108" fill="#0B1B17"/>
+  <g fill="none" stroke-width="100">
+    <circle cx="256" cy="256" r="150" stroke="#254B40"/>
+    <path class="progress" d="M256 106 A150 150 0 1 1 106 256"
+          stroke="#67E8A5" stroke-linecap="round" pathLength="100" stroke-dasharray="100 100"/>
   </g>
 </svg>
