@@ -44,47 +44,11 @@ Na visão geral abaixo você encontra os projetos em que mais tenho trabalhado:
 </p>
 
 <p>
-  <a href="https://github.com/carlos0ff/cafecontrol"><picture><img align="left" width="94" height="94" alt="Ícone do CafeControl" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/f9f7c87f3c38a510d4e0769a3c3ce1b923fa85b8/projetos/icones/cafecontrol.svg"></picture></a>
-  <strong>CafeControl — Controle de finanças pessoais</strong><br>
-  <a href="https://github.com/carlos0ff/cafecontrol"><strong>cafecontrol</strong></a> • Projeto de estudo da Formação PHP<br>
-  Linguagens &amp; Tecnologias: <code>PHP</code>, <code>MySQL</code>, <code>PDO</code>, <code>Composer</code>, <code>JavaScript</code><br>
-  Projeto para organizar contas a pagar e receber, acompanhar vencimentos e prever o saldo mensal.
-  <br clear="left">
-</p>
-
-<p>
-  <a href="https://github.com/carlos0ff/workfacilit-challenge"><picture><img align="left" width="94" height="94" alt="Ícone do WorkFacilit Tech Challenge" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/633a78075ef2dc7a6faf9741dd56ca196a66569a/projetos/icones/workfacilit-challenge.svg"></picture></a>
-  <strong>WorkFacilit Tech Challenge — Atendimento via WhatsApp</strong><br>
-  <a href="https://github.com/carlos0ff/workfacilit-challenge"><strong>workfacilit-challenge</strong></a> • Desafio de backend<br>
-  Linguagens &amp; Tecnologias: <code>PHP</code>, <code>Laravel</code>, <code>PostgreSQL</code>, <code>SQLite</code>, <code>PHPUnit</code><br>
-  Desafio de API para classificar mensagens, evitar duplicidades e distribuir atendimentos entre filas.
-  <br clear="left">
-</p>
-
-<p>
   <a href="https://github.com/carlos0ff/picpay-challenge"><picture><img align="left" width="94" height="94" alt="Ícone do PicPay Challenge" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/e72aeb77566747a04a775250ee4160a9acfd13d1/projetos/icones/picpay-challenge.svg"></picture></a>
   <strong>PicPay Challenge — Transferências entre carteiras digitais</strong><br>
   <a href="https://github.com/carlos0ff/picpay-challenge"><strong>picpay-challenge</strong></a> • Backend em planejamento<br>
   Tecnologias previstas: <code>PHP</code>, <code>Laravel</code>, <code>PostgreSQL</code>, <code>Docker</code>, <code>PHPUnit</code><br>
   Proposta: API REST com validação de saldo, autorização externa e transferências atômicas.
-  <br clear="left">
-</p>
-
-<p>
-  <a href="https://github.com/carlos0ff/php-tips"><picture><img align="left" width="94" height="94" alt="Ícone do PHP Tips" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/0c15db6b7c1eb2bb2c5cf26f921e0368a2b49067/projetos/icones/php-tips.svg"></picture></a>
-  <strong>PHP Tips — PHP puro, do Composer ao MVC</strong><br>
-  <a href="https://github.com/carlos0ff/php-tips"><strong>php-tips</strong></a> • Projeto de estudo<br>
-  Linguagens &amp; Tecnologias: <code>PHP 8.4</code>, <code>Composer</code>, <code>MySQL</code>, <code>PHPMailer</code>, <code>CoffeeCode Router</code><br>
-  Destaques: CRUD com Data Layer, envio de e-mails e roteamento em MVC.
-  <br clear="left">
-</p>
-
-<p>
-  <a href="https://github.com/carlos0ff/estrutura_de_dados"><picture><img align="left" width="94" height="94" alt="Ícone de Estrutura de Dados" src="https://raw.githubusercontent.com/carlos0ff/carlos0ff/d467ff1db0e2eeff7303d2cd533ef6e225d0ba96/projetos/icones/estrutura-de-dados-arvore.svg"></picture></a>
-  <strong>Estrutura de Dados — Listas, árvores e grafos</strong><br>
-  <a href="https://github.com/carlos0ff/estrutura_de_dados"><strong>estrutura_de_dados</strong></a> • Projeto acadêmico<br>
-  Linguagens &amp; Tecnologias: <code>C</code>, <code>PHP</code>, <code>Java</code><br>
-  Destaques: exercícios de busca binária, divisão e conquista e análise de algoritmos.
   <br clear="left">
 </p>
 
